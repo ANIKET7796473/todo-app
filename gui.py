@@ -1,7 +1,7 @@
 
 import FreeSimpleGUI as sg
 import functions
-
+sg.theme("DarkGrey")
 label = sg.Text("Type in a To-do")
 input_box = sg.InputText(tooltip="Enter todo", key="Todo")
 add_button = sg.Button("Add")
