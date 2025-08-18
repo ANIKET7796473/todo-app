@@ -51,6 +51,7 @@ while True:
                 functions.write_todos(todos)
                 window["Listbox"].update(values=todos)
                 window["Todo"].update(value="")
+                
             except IndexError:
                 sg.popup("Please select an item first.")
         case "Complete":
